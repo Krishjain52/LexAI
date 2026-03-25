@@ -1,0 +1,77 @@
+NON-DISCLOSURE AGREEMENT (NDA)
+SAMPLE LEGAL DOCUMENT FOR TESTING
+
+This Non-Disclosure Agreement ("Agreement") is entered into as of January 1, 2024, by and between:
+
+DISCLOSING PARTY: Acme Corporation, a Delaware corporation ("Company")
+RECEIVING PARTY: John Doe, an individual ("Recipient")
+
+RECITALS
+
+WHEREAS, the Company possesses certain confidential and proprietary information relating to its business operations, trade secrets, financial data, client lists, and technology; and
+
+WHEREAS, the Recipient desires to receive certain confidential information from the Company for the purpose of evaluating a potential business relationship;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+
+1.1 "Confidential Information" means any and all information or data that has or could have commercial value or other utility in the business in which the Company is engaged. If Confidential Information is in written form, the Company shall label or stamp the materials with the word "Confidential" or some similar warning. If Confidential Information is transmitted orally, the Company shall promptly provide writing indicating that such oral communication constituted Confidential Information.
+
+1.2 Confidential Information includes, but is not limited to: trade secrets, business plans, financial projections, customer lists, product designs, software code, marketing strategies, and any other proprietary information.
+
+2. OBLIGATIONS OF RECEIVING PARTY
+
+2.1 The Recipient agrees to: (a) hold the Confidential Information in strict confidence; (b) not to disclose the Confidential Information to third parties without prior written consent; (c) use the Confidential Information solely for evaluating the potential business relationship; (d) protect the Confidential Information using the same degree of care as used to protect its own confidential information, but in no event less than reasonable care.
+
+2.2 The Recipient shall limit access to the Confidential Information to its employees, agents, and contractors who have a need to know and who are bound by confidentiality obligations no less restrictive than those contained herein.
+
+3. EXCLUSIONS FROM CONFIDENTIAL INFORMATION
+
+3.1 The obligations under this Agreement do not apply to information that: (a) is or becomes publicly known through no breach by the Recipient; (b) was rightfully in the Recipient's possession prior to disclosure; (c) was independently developed by Recipient without use of Confidential Information; (d) is required to be disclosed by law or court order, provided that the Recipient gives the Company prompt written notice.
+
+4. TERM AND TERMINATION
+
+4.1 This Agreement shall remain in effect for a period of three (3) years from the date of execution ("Term").
+
+4.2 Either party may terminate this Agreement upon thirty (30) days written notice to the other party. Upon termination, the Recipient shall promptly return or destroy all Confidential Information.
+
+4.3 Notwithstanding the foregoing, confidentiality obligations with respect to trade secrets shall survive termination of this Agreement indefinitely.
+
+5. REMEDIES
+
+5.1 The Recipient acknowledges that any breach of this Agreement may cause irreparable harm to the Company, and that monetary damages may be inadequate. Accordingly, the Company shall be entitled to seek equitable relief, including injunction and specific performance, in addition to all other remedies available at law or in equity.
+
+5.2 In any action to enforce this Agreement, the prevailing party shall be entitled to recover reasonable attorney's fees and costs.
+
+6. INDEMNIFICATION
+
+6.1 The Recipient agrees to indemnify, defend, and hold harmless the Company and its officers, directors, employees, agents, and successors from and against any and all claims, damages, losses, costs, and expenses (including reasonable attorney's fees) arising out of or relating to any breach of this Agreement by the Recipient.
+
+7. NON-COMPETE AND NON-SOLICITATION
+
+7.1 During the Term and for a period of one (1) year thereafter, the Recipient shall not, directly or indirectly, engage in any business that competes with the Company within the geographic area where the Company conducts business.
+
+7.2 During the Term and for a period of two (2) years thereafter, the Recipient shall not solicit or hire any employee, contractor, or consultant of the Company.
+
+8. GENERAL PROVISIONS
+
+8.1 Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflict of law principles.
+
+8.2 Dispute Resolution. Any dispute arising out of this Agreement shall first be subject to good-faith negotiation. If unresolved within thirty (30) days, the dispute shall be submitted to binding arbitration under the rules of the American Arbitration Association.
+
+8.3 Entire Agreement. This Agreement constitutes the entire agreement between the parties with respect to the subject matter hereof and supersedes all prior negotiations, representations, and agreements.
+
+8.4 Amendments. No amendment to this Agreement shall be effective unless made in writing and signed by both parties.
+
+8.5 Severability. If any provision of this Agreement is found to be unenforceable, the remaining provisions shall continue in full force and effect.
+
+8.6 Waiver. No waiver of any provision of this Agreement shall be effective unless in writing.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+ACME CORPORATION                    RECIPIENT
+By: ___________________            By: ___________________
+Name: Jane Smith                   Name: John Doe
+Title: Chief Legal Officer         Date: January 1, 2024
+Date: January 1, 2024

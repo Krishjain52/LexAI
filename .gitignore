@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+data/vectorstore/
+.streamlit/secrets.toml
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+data/vectorstore/
+__pycache__/
+.venv/
+venv/
